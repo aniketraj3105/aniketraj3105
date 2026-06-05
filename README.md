@@ -1,6 +1,6 @@
 ## Hi there 👋
 # 💫 About Me:
-"19 year old coding geek, currently finishing my engineering"<br><br>"I'm currently working on Web Development integrating with Al"<br><br>"I'm looking to collaborate on open-source projects.<br><br>"I'm looking to collaborate on web development"<br><br>"looking forward to learn and grow"
+"20 year old coding geek, currently finishing my engineering"<br><br>"I'm currently working on Web Development integrating with Al"<br><br>"I'm looking to collaborate on open-source projects.<br><br>"I'm looking to collaborate on web development"<br><br>"looking forward to learn and grow"
 
 
 ## 🌐 Socials:
